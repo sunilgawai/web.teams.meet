@@ -1,5 +1,4 @@
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { Button } from "@/components/ui/button";
 import {
 	DropdownMenu,
 	DropdownMenuContent,
@@ -20,7 +19,7 @@ const Home = () => {
 						Chat with friends & family
 					</h4>
 				</div>
-				{new Array(12).fill(null).map((i, idx) => (
+				{new Array(12).fill(null).map((_, idx) => (
 					<div
 						key={idx}
 						className="w-full h-10 rounded-sm flex flex-row items-center justify-center gap-4 px-2 pb-2 my-2 border-b"
@@ -62,7 +61,6 @@ const Home = () => {
 						<p className="text-sm text-muted-foreground">
 							You can start calling & meetings.
 						</p>
-						{/* <Button className="mt-4">Add Product</Button> */}
 					</div>
 				</div>
 			</div>
